@@ -1,0 +1,13 @@
+{
+  "name": "caretrail-pillbox",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Remote medicine tracking (H-II) with a picture and voice medicine plan (Track 2)",
+  "scripts": {
+    "start": "node server/server.js",
+    "demo": "node server/server.js --demo",
+    "test": "node --test test/e2e.test.js",
+    "lint": "node --check server/server.js && node --check server/app.js && node --check public/app.js"
+  },
+  "engines": { "node": ">=22.13.0" }
+}
